@@ -542,6 +542,14 @@
       "install": "npm i github:Jeffrey0117/shop-disclosure-kit",
       "keywords": [],
       "skill": true
+    },
+    {
+      "name": "launch-check-kit",
+      "covers": "上線前自動檢查網站：條款頁、金鑰外洩、HTTPS、meta/OG/favicon、sitemap/robots、圖片、速度、404、壞連結、分析工具…一行指令出報告",
+      "repo": "https://github.com/Jeffrey0117/launch-check-kit",
+      "install": "npm i github:Jeffrey0117/launch-check-kit",
+      "keywords": [],
+      "skill": true
     }
   ]
 }
