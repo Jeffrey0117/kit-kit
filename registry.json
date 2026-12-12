@@ -550,6 +550,30 @@
       "install": "npm i github:Jeffrey0117/launch-check-kit",
       "keywords": [],
       "skill": true
+    },
+    {
+      "name": "doorbell-kit",
+      "covers": "Tiny resident C# doorbell for Electron tray tools: owns the hotkeys, does the instant part itself (e.g. freeze screen + select), wakes the Electron app with --doorbell <cmd> only for slow work; Electron quits after idle. DuckShot: 307MB -> 24MB resident, hotkey-to-overlay 1s -> ~70ms.",
+      "repo": "https://github.com/Jeffrey0117/doorbell-kit",
+      "install": "git clone https://github.com/Jeffrey0117/doorbell-kit (C# projects referenced by source; copy electron/doorbell.js)",
+      "keywords": [
+        "electron",
+        "tray",
+        "resident",
+        "memory",
+        "hotkey",
+        "global shortcut",
+        "on-demand",
+        "idle quit",
+        "screenshot",
+        "overlay",
+        "c#",
+        "winforms",
+        "doorbell",
+        "門鈴",
+        "按需啟動"
+      ],
+      "skill": true
     }
   ]
 }
