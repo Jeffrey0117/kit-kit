@@ -574,6 +574,29 @@
         "按需啟動"
       ],
       "skill": true
+    },
+    {
+      "name": "keysound-kit",
+      "covers": "打字時的機械鍵盤聲（茶軸／紅軸／青軸真錄音）：一行接到任何輸入框，手機和注音輸入法都有聲音，切 app 回來不會啞掉；onKey 可接鍵帽動畫。零依賴、瀏覽器用。",
+      "repo": "https://github.com/Jeffrey0117/keysound-kit",
+      "install": "npm i github:Jeffrey0117/keysound-kit",
+      "keywords": [
+        "keyboard",
+        "sound",
+        "typing",
+        "key click",
+        "mechanical",
+        "web audio",
+        "鍵盤",
+        "鍵盤聲",
+        "打字聲",
+        "音效",
+        "機械鍵盤",
+        "茶軸",
+        "紅軸",
+        "青軸"
+      ],
+      "skill": true
     }
   ]
 }
